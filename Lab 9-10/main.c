@@ -4,7 +4,6 @@
  *      Assign values and print them. Experiment with naming conventions and scope.
  * Course: Structured Programming Concepts (26CSE0105)
  */
-
 #include <stdio.h>
 
 // Global constant definition
